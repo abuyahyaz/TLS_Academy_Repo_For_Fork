@@ -1,0 +1,4 @@
+Git is a control system
+Git : local host / inside your computer
+Github: onlline  / out side your computer
+commit : Save changes permanently
