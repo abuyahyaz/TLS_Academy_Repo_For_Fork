@@ -1,0 +1,12 @@
+
+#what youlearned about git
+im learning how you can track your code changs ,collaporating with your team,copy from another github account.
+
+
+#difference bw git and github
+git is version control system it tracks your files modified,deleted,untracked.
+github is online repository building on git.
+
+
+#what is commit
+is command saves staged files into repository.
