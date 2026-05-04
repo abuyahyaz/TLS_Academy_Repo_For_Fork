@@ -1,0 +1,5 @@
+My name is Yazzid. I am passionate about learning technology and programming.
+ I enjoy studying web development, Django, Python, MySQL, Git, and React. 
+ I like building projects and improving my coding skills every day. 
+ I am interested in creating online systems and learning how databases and backend development work. 
+ I always try to improve myself through practice and continuous learning.
