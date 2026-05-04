@@ -1,0 +1,12 @@
+ What you learned about Git
+i learned git is a version control system that allows developers to track changes in their code and collaborate with others. It helps manage code changes, resolve conflicts, and maintain a history of the project. Git is essential for teamwork and efficient project management in software development.
+
+Difference between Git and GitHub
+ Git is a version control system that allows developers to track changes in their code and collaborate with others. It is a command-line tool that can be used locally on a developer's computer.
+ GitHub, on the other hand, is a web-based platform that provides hosting for Git repositories. It allows developers to share their code with others, collaborate on projects, and manage their codebase in a centralized location. GitHub also offers additional features such as issue tracking, pull requests, and project management tools. In summary, Git is the tool for version control, while GitHub is a platform that utilizes Git for collaboration and code hosting.
+
+ What is a commit
+ A commit is a snapshot of changes made to a codebase. It represents a specific point in the history of a project and includes information about the changes made, such as the author, date, and a message describing the changes. Commits are used to track the progress of a project and allow developers to collaborate effectively by sharing their changes with others. Each commit is identified by a unique hash, which can be used to reference specific changes in the codebase.
+
+
+
