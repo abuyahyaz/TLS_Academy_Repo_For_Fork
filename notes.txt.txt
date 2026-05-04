@@ -1,0 +1,10 @@
+git waa version control system
+
+git and GitHub waxey ku kala duwan yihiin
+
+> git ku waa local mechine qabta shaqooyinka user ka dhex qabanayo computerkiisa
+halka 
+
+> GitHub yahey platform online oo userska ka caawiya iney fuliyaan shaqooyinkooda iyaga oo kala fog.
+
+> commit waa save mode, oo wuxuu snapshot ku sameeyaa shaqooyinka staging areada ka soo gudba ee repositoryga aan u dirno
