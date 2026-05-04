@@ -1,0 +1,9 @@
+the reason I learn git is 
+it gives snapshots of your projects 
+work with team 
+
+
+git is version control system 
+GitHub is platform that hosts git repo 
+  
+commit is save changes with message 
