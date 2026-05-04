@@ -1,0 +1,6 @@
+
+since i started Telesom academy, i have learned how to use git, track files, commit, merger and etc.
+
+Git is on local or machine while gitHub is online(remote)
+
+commit is stagging area where you tell others what you have done.
