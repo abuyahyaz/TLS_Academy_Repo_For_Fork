@@ -1,0 +1,6 @@
+Git and GitHub
+i have learned how to 
+1. create a branch
+2. to merge code
+3. to pull code
+4. collaborate with others
