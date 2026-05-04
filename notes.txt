@@ -1,6 +1,16 @@
-Git and GitHub
-i have learned how to 
+1. Git and GitHub
+I have learned how to :
 1. create a branch
 2. to merge code
 3. to pull code
 4. collaborate with others
+
+
+2. Difference between Git and GitHub
+
+ .Git = tool to track code changes
+ .GitHub = website to store and share code
+
+3. What is a Commit
+
+ A commit = a snapshot of your code
