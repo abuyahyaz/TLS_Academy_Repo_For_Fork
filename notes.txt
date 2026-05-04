@@ -1,0 +1,5 @@
+we learn git : >git is a version control system 
+the different git and GitHub 
+>git : local machine
+>github cloud platform that different users work together on same project
+>commit works as snapshot or save
