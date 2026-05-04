@@ -1,0 +1,12 @@
+What you learned about Git
+
+git is version control tool 
+
+Difference between Git and GitHub 
+
+git is tool and githuib is the platform
+
+ What is a commit
+
+commit is command to record each step 
+
